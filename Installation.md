@@ -1,15 +1,12 @@
-Welcome to the Esp8266-WiFi-Bait wiki!
 
-Installation
+**How to make a WIFI BAIT with ESP8266?**
 
-How to make a WIFI BAIT with ESP8266?
-
-1. First of all you need one piece of ESP8266 development board with
+**1. First of all you need one piece of ESP8266 development board with**
 MicroUSB port, like this one below:
 
 ![](http://image.3001.net/images/20170926/15063564774943.jpg!small)
 
-2. Upload the WIFI BAIT firmware to ESP8266
+**2. Upload the WIFI BAIT firmware to ESP8266**
 * Install dirver for your ESP8266 (CH341SER.zip, i have uploaded on Github for you guys to use)
 * You need flash_download_tools_v3.6.5 and WIFI BAIT firmware,
 which I have attach it here
@@ -56,7 +53,7 @@ and upload the firmware again.
 
 
 
-3. Upload webpages to esp8266 using Arduino
+**3. Upload webpages to esp8266 using Arduino**
 You need webpages and webpage upload tools, which I have
 attached here
 
@@ -83,18 +80,18 @@ folder you just create. copy all the files in webpages\data you
 downloaded and paste into the empty data under your project
 folder.
 
-4. Go back to Arduino
+**4. Go back to Arduino**
 Click tools and check the configuration, just follow the configuration
 in the picture, except Port (choose port according to your real
 situation) and development board (you should choose base on the
 type of your development board)
 ![](http://image.3001.net/images/20170926/15063571576506.png!small)
 
-5. After that, please click upload button, it is starting uploading the
+**5. After that, please click upload button, it is starting uploading the**
 webpages and wait about 1 minute when the led light does not
 twinkle, it means the firmware has been uploaded.
 
-6. Connect to HH wifi SSID and input 192.168.1.1/backdoor.html to your
+**6. Connect to HH wifi SSID and input 192.168.1.1/backdoor.html to your**
 browser address bar (wifi password is : m1234567), then you will see the backend
 ![](http://image.3001.net/images/20170926/15063572156097.png!small)
 
