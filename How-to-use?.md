@@ -1,4 +1,7 @@
-Connect to HH wifi SSID and input 192.168.1.1/backdoor (wifi password is : m1234567).html to your browser address bar, then you will see the backend. When you log in esp8226, you need to select one wifi ssid to attack,
+* Logging in Esp8266 backend by Connecting to wifi SSID: HH 
+(192.168.1.1/backdoor.html, wifi password is : m1234567)
+
+* When you log in esp8226, you need to select one wifi ssid to attack,
 and key in the number in the front of the wifi SSID and press ‘yes ’
 button, then esp8226 will create a fake AP that has same name with
 the WIFI SSID we want to attack, and all the devices connected to the
