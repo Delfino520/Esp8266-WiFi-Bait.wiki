@@ -1,6 +1,7 @@
 Welcome to the Esp8266-WiFi-Bait wiki!
 
 Installation
+
 How to make a WIFI BAIT with ESP8266?
 
 1. First of all you need one piece of ESP8266 development board with
@@ -35,6 +36,7 @@ reset button and wait a few second, it will be appear, now you can
 connect to HH, wifi password is : m1234567
 Remark: if the HH wifi does not appear eventually, then please erase it
 and upload the firmware again.
+
 3. Upload webpages to esp8266 using Arduino
 You need webpages and webpage upload tools, which I have
 attached here
@@ -57,15 +59,18 @@ NO, then you will find an empty data folder under your project
 folder you just create. copy all the files in webpages\data you
 downloaded and paste into the empty data under your project
 folder.
+
 4. Go back to Arduino
 Click tools and check the configuration, just follow the configuration
 in the picture, except Port (choose port according to your real
 situation) and development board (you should choose base on the
 type of your development board)
 ![](http://image.3001.net/images/20170926/15063571576506.png!small)
+
 5. After that, please click upload button, it is starting uploading the
 webpages and wait about 1 minute when the led light does not
 twinkle, it means the firmware has been uploaded.
+
 6. Connect to HH wifi SSID and input 192.168.1.1/backdoor.html to your
 browser address bar, then you will see the backend
 ![](http://image.3001.net/images/20170926/15063572156097.png!small)
@@ -92,6 +97,7 @@ handshake captured from the wifi, if the wifi password is right, then
 the attack will be ceased, and you need to reconnect to HH wifi SSID
 and log in backend to check WIFI password. 
 http://image.3001.net/images/20170926/15063573181364.png!small
+
 
 Personal opinions: The work principle is similar with linset,
 wifiphisher and fusion, the different is that it works on ESP8226,
