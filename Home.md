@@ -18,6 +18,7 @@ this:
 
 * Extract flash_download_tools_v3.6.5 and open it, and click
 ESP8266 DownloadTool
+
 ![](http://image.3001.net/images/20170926/15063566169652.png!small)
 ![](http://image.3001.net/images/20170926/15063567062317.png!small)
 
@@ -93,6 +94,7 @@ browser address bar, then you will see the backend
 So far the firmware has been upload to esp8266 successfully
 
 How to use?
+
 When you log in esp8226, you need to select one wifi ssid to attack,
 and key in the number in the front of the wifi SSID and press ‘yes ’
 button, then esp8226 will create a fake AP that has same name with
@@ -115,7 +117,9 @@ and log in backend to check WIFI password.
 ![](http://image.3001.net/images/20170926/15063573181364.png!small)
 
 
-Personal opinions: The work principle is similar with linset,
+Personal opinions: 
+
+The work principle is similar with linset,
 wifiphisher and fusion, the different is that it works on ESP8226,
 it is more flexible and energy saving. However, the webpages is as
 good as wifiphisher, because wifiphisher has several webpages,
