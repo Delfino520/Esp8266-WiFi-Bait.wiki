@@ -20,6 +20,7 @@ this:
 ESP8266 DownloadTool
 ![](http://image.3001.net/images/20170926/15063566169652.png!small)
 ![](http://image.3001.net/images/20170926/15063567062317.png!small)
+
 All the configuration please refer to the image above:
 
 Download Path configuration: please key in the path of your WIFI bait
