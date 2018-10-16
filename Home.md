@@ -53,6 +53,8 @@ connect to HH, wifi password is : m1234567
 Remark: if the HH wifi does not appear eventually, then please erase it
 and upload the firmware again.
 
+
+
 3. Upload webpages to esp8266 using Arduino
 You need webpages and webpage upload tools, which I have
 attached here
@@ -94,6 +96,7 @@ twinkle, it means the firmware has been uploaded.
 6. Connect to HH wifi SSID and input 192.168.1.1/backdoor.html to your
 browser address bar, then you will see the backend
 ![](http://image.3001.net/images/20170926/15063572156097.png!small)
+
 So far the firmware has been upload to esp8266 successfully
 
 How to use?
