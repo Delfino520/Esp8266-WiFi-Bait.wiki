@@ -6,6 +6,7 @@ How to make a WIFI BAIT with ESP8266?
 
 1. First of all you need one piece of ESP8266 development board with
 MicroUSB port, like this one below:
+
 ![](http://image.3001.net/images/20170926/15063564774943.jpg!small)
 
 2. Upload the WIFI BAIT firmware to ESP8266
@@ -14,12 +15,14 @@ which I have attach it here
 * Plug in your ESP8266 into your computer with windows system
 and go to device manager checking serial ports of ESP8266, like
 this:
+
 ![](http://image.3001.net/images/20170926/15063566049135.png)
 
 * Extract flash_download_tools_v3.6.5 and open it, and click
 ESP8266 DownloadTool
 
 ![](http://image.3001.net/images/20170926/15063566169652.png!small)
+
 ![](http://image.3001.net/images/20170926/15063567062317.png!small)
 
 All the configuration please refer to the image above:
