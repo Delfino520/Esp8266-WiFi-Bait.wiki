@@ -53,9 +53,9 @@ and upload the firmware again.
 
 
 
-**3. Upload webpages to esp8266 using Arduino**
+**3. Upload webpages to esp8266 using Arduino
 You need webpages and webpage upload tools, which I have
-attached here
+attached here**
 
 * go to File -> Preferences add the URLs in Additional Boards
 Manager URLs
